@@ -1,11 +1,11 @@
 services:
   postgres:
     image: postgres:latest
-    container_name: mattilda_postgres
+    container_name: myschool_postgres
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: admin1234
-      POSTGRES_DB: mattilda
+      POSTGRES_DB: myschool
     ports:
       - "5432:5432"
     volumes:
@@ -13,7 +13,7 @@ services:
 
   redis:
     image: redis:latest
-    container_name: mattilda_redis
+    container_name: myschool_redis
     ports:
       - "6379:6379"
     volumes:

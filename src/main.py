@@ -29,7 +29,7 @@ logger.add(
     "../app.log", rotation=LOG_ROTATION, retention=LOG_RETENTION, level=LOG_LEVEL
 )
 
-app = FastAPI(title="Mattilda Schools API", docs_url="/swagger")
+app = FastAPI(title="My School API", docs_url="/swagger")
 
 
 @app.on_event("startup")
@@ -52,5 +52,5 @@ app.include_router(invoice_router)
 if __name__ == "__main__":
     import uvicorn
 
-    logger.info("Starting Mattilda Schools API server...")
+    logger.info("Starting MySchool Schools API server...")
     uvicorn.run("main:app", host="0.0.0.0", port=API_PORT, reload=True)

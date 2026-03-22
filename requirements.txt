@@ -1,0 +1,10 @@
+sqlalchemy
+psycopg2-binary
+python-dotenv
+loguru
+redis
+fastapi
+uvicorn
+pytest
+httpx
+dependency-injector
